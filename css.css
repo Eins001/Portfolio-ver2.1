@@ -906,6 +906,28 @@ main {
     gap: 20px;
 }
 
+.projects-grid.projects-single {
+    grid-template-columns: minmax(0, 620px);
+    justify-content: center;
+}
+
+.project-link {
+    margin-top: 4px;
+}
+
+.project-image.project-cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 0 0 24px;
+    overflow: hidden;
+}
+
+.project-image.project-cover img {
+    display: block;
+    object-fit: cover;
+}
+
 .project-card {
     padding: 30px;
 
